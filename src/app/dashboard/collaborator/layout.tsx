@@ -88,7 +88,7 @@ export default function CollaboratorDashboardLayout({
             borderBottom: "1px solid rgba(255,255,255,0.06)",
           }}
         >
-          <a
+          <Link
             href="/"
             style={{
               fontFamily: "Fraunces, serif",
@@ -118,7 +118,7 @@ export default function CollaboratorDashboardLayout({
               و
             </span>
             Wijha
-          </a>
+          </Link>
         </div>
 
         <div
